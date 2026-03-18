@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "Animations and page transitions"
+  "zustand": "Global state management for auth and cart"
+  "lucide-react": "Beautiful consistent icons"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+  "date-fns": "Date formatting for orders and notifications"
+
+images:
+  - path: "artifacts/marketplace/public/images/hero-bg.png"
+    description: "Vibrant abstract modern background in warm amber, orange, and soft yellow hues, fluid shapes, 3d minimal style, extremely high quality"
+    aspect_ratio: "16:9"
+  - path: "artifacts/marketplace/public/images/promo-banner.png"
+    description: "3d illustration of a shopping cart with colorful floating boxes and shopping bags in vibrant orange and purple, clean studio lighting"
+    aspect_ratio: "16:9"
+  - path: "artifacts/marketplace/public/images/auth-bg.png"
+    description: "Clean minimal geometric shapes in soft orange and cream colors, soft studio lighting, modern 3d abstract"
+    aspect_ratio: "1:1"
+
+notes:
+  - Auth token is injected via patched window.fetch to seamlessly integrate with generated orval hooks.
+  - Using Zustand for persistent cart and auth state.
