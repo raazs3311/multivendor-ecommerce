@@ -6,6 +6,9 @@ import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
+const port = Number(process.env.PORT) || 5000;
+const apiTarget = process.env.API_URL || "http://localhost:8080";
+
 export default defineConfig({
   plugins: [
     react(),
@@ -24,10 +27,23 @@ export default defineConfig({
     emptyOutDir: true,
   },
   server: {
+    port,
+    host: "0.0.0.0",
     allowedHosts: true,
     fs: {
       strict: true,
       deny: ["**/.*"],
     },
+    proxy: {
+      "/api": {
+        target: apiTarget,
+        changeOrigin: true,
+      },
+    },
+  },
+  preview: {
+    port,
+    host: "0.0.0.0",
+    allowedHosts: true,
   },
 });
