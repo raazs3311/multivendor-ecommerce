@@ -16,7 +16,8 @@
     "cors": "^2",
     "drizzle-orm": "catalog:",
     "express": "^5",
-    "jsonwebtoken": "^9.0.3"
+    "jsonwebtoken": "^9.0.3",
+    "serve-static": "^2.2.1"
   },
   "devDependencies": {
     "@replit/vite-plugin-runtime-error-modal": "catalog:",
@@ -28,6 +29,7 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "catalog:",
+    "@types/serve-static": "^2.2.0",
     "@vitejs/plugin-react": "catalog:",
     "esbuild": "^0.27.3",
     "tsx": "catalog:",
